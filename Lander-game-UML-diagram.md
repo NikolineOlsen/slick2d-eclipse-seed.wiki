@@ -1,1 +1,1 @@
-<a href="http://tinypic.com?ref=2ah5rft" target="_blank"><img src="http://i57.tinypic.com/2ah5rft.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=33mo9kh" target="_blank"><img src="http://i58.tinypic.com/33mo9kh.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
